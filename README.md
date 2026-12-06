@@ -12,8 +12,6 @@ numeric-2 is a TypeScript rewrite of [numeric.js](https://github.com/sloisel/num
 
 ## Example
 
-The package is not published on npm; see [Using it](#using-it) for how to load it.
-
 ```ts
 import { Matrix, linalg, defaultRng } from "numeric-2";
 

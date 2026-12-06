@@ -1,6 +1,6 @@
 {
   "name": "numeric-2",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Numerical analysis in TypeScript: a modern, eval-free port of numeric.js (linear algebra, complex numbers, FFT, sparse matrices, optimization, ODEs, splines).",
   "keywords": [
     "numeric",
